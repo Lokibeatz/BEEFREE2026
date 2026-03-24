@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>GULI LASHES BEFREE | Студия маникюра</title>
+    <meta name="description" content="Студия маникюра GULI LASHES BEFREE в Навои. Профессиональный уход, покрытие гель-лак, дизайн ногтей. Запись онлайн.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #fff9f7;
+            color: #2e2a28;
+            line-height: 1.4;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        header {
+            background: #fff;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .header-flex {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 16px 0;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            background: linear-gradient(135deg, #d4af7a, #b48c5c);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        .logo span {
+            font-size: 0.9rem;
+            font-weight: 400;
+            color: #a07e5c;
+        }
+        .nav a {
+            text-decoration: none;
+            color: #4a3b32;
+            font-weight: 500;
+            margin-left: 28px;
+            transition: 0.2s;
+        }
+        .nav a:hover {
+            color: #c67b4e;
+        }
+        .btn-primary {
+            background: #e7b183;
+            color: white;
+            padding: 10px 24px;
+            border-radius: 40px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.2s;
+            display: inline-block;
+            border: none;
+            cursor: pointer;
+        }
+        .btn-primary:hover {
+            background: #d49c6c;
+            transform: scale(0.98);
+        }
+        .btn-outline {
+            background: transparent;
+            border: 1.5px solid #e7b183;
+            color: #c67b4e;
+            padding: 8px 20px;
+            border-radius: 40px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: 0.2s;
+        }
+        .btn-outline:hover {
+            background: #e7b18310;
+        }
+        .hero {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+            padding: 60px 0 40px;
+        }
+        .hero-text {
+            flex: 1;
+        }
+        .hero-text h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 20px;
+            color: #2c241f;
+        }
+        .hero-text p {
+            font-size: 1.1rem;
+            color: #6b5a4e;
+            margin-bottom: 32px;
+            max-width: 500px;
+        }
+        .hero-image {
+            flex: 1;
+            text-align: center;
+        }
+        .hero-image img {
+            max-width: 100%;
+            border-radius: 32px;
+            box-shadow: 0 20px 35px -10px rgba(0,0,0,0.1);
+        }
+        .advantages {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin: 60px 0;
+            text-align: center;
+        }
+        .adv-item {
+            flex: 1;
+            background: white;
+            padding: 28px 16px;
+            border-radius: 32px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.03);
+        }
+        .adv-item i {
+            font-size: 2.5rem;
+            color: #e7b183;
+            margin-bottom: 16px;
+        }
+        .adv-item h3 {
+            font-size: 1.3rem;
+            margin-bottom: 8px;
+        }
+        .adv-item p {
+            color: #7c6b5e;
+        }
+        .section-title {
+            text-align: center;
+            font-size: 2.2rem;
+            margin: 60px 0 20px;
+            color: #2e2a28;
+        }
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 30px;
+            margin: 40px 0;
+        }
+        .service-card {
+            background: white;
+            border-radius: 28px;
+            padding: 24px;
+            transition: 0.2s;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.03);
+            border: 1px solid #f0e4dc;
+        }
+        .service-card:hover {
+            transform: translateY(-5px);
+        }
+        .service-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 12px;
+        }
+        .price {
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: #c67b4e;
+            margin: 15px 0 10px;
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 40px 0 60px;
+        }
+        .gallery-item {
+            border-radius: 24px;
+            overflow: hidden;
+            aspect-ratio: 1 / 1;
+            cursor: pointer;
+        }
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: 0.3s;
+        }
+        .gallery-item:hover img {
+            transform: scale(1.03);
+        }
+        .contact-block {
+            background: #fff4ef;
+            border-radius: 48px;
+            padding: 48px 32px;
+            margin: 60px 0;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+            justify-content: space-between;
+        }
+        .contact-info {
+            flex: 1;
+        }
+        .contact-info h3 {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+        }
+        .contact-details p {
+            margin: 15px 0;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .contact-details i {
+            width: 28px;
+            color: #c67b4e;
+        }
+        .form {
+            flex: 1;
+        }
+        .form input, .form textarea {
+            width: 100%;
+            padding: 14px 18px;
+            margin-bottom: 16px;
+            border: 1px solid #e2cfc2;
+            border-radius: 28px;
+            font-family: inherit;
+            background: white;
+            outline: none;
+        }
+        .form input:focus, .form textarea:focus {
+            border-color: #e7b183;
+        }
+        .form button {
+            width: 100%;
+            position: relative;
+        }
+        .form button.loading {
+            opacity: 0.7;
+            pointer-events: none;
+        }
+        footer {
+            text-align: center;
+            padding: 30px 0;
+            border-top: 1px solid #f0e4dc;
+            color: #a39284;
+            font-size: 0.85rem;
+        }
+        .social-links {
+            margin-top: 20px;
+        }
+        .social-links a {
+            color: #b48c5c;
+            font-size: 1.4rem;
+            margin: 0 10px;
+            transition: 0.2s;
+        }
+        .social-links a:hover {
+            color: #c67b4e;
+        }
+        @media (max-width: 768px) {
+            .header-flex {
+                flex-direction: column;
+            }
+            .nav a {
+                margin: 0 12px;
+            }
+            .hero {
+                flex-direction: column-reverse;
+                text-align: center;
+                padding-top: 20px;
+            }
+            .hero-text h1 {
+                font-size: 2.2rem;
+            }
+            .advantages {
+                flex-direction: column;
+            }
+            .contact-block {
+                flex-direction: column;
+            }
+            .section-title {
+                font-size: 1.8rem;
+            }
+        }
+        .modal-img {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.85);
+            z-index: 1000;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+        }
+        .modal-img img {
+            max-width: 90%;
+            max-height: 90%;
+            border-radius: 16px;
+        }
+        .toast-message {
+            position: fixed;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #2e2a28;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 40px;
+            font-size: 0.9rem;
+            z-index: 1001;
+            opacity: 0;
+            transition: opacity 0.3s;
+            pointer-events: none;
+        }
+        .toast-message.show {
+            opacity: 1;
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container header-flex">
+        <div class="logo">GULI LASHES BEFREE <span>| manicure & design</span></div>
+        <div class="nav">
+            <a href="#services">Услуги</a>
+            <a href="#gallery">Работы</a>
+            <a href="#contacts">Контакты</a>
+            <a href="#booking" class="btn-outline">Записаться</a>
+        </div>
+    </div>
+</header>
+
+<main>
+    <div class="container">
+        <div class="hero">
+            <div class="hero-text">
+                <h1>Идеальный маникюр<br>для настоящих леди</h1>
+                <p>Студия GULI LASHES BEFREE — авторский дизайн, стерильность и уют. Запишись на удобное время в Навои.</p>
+                <a href="#booking" class="btn-primary">Выбрать время</a>
+            </div>
+            <div class="hero-image">
+                <!-- Главное фото (hero) -->
+                <img src="https://www.hibiny.ru/images/news/2025/444358/b1b9eb9b705b461a2582d65fa75d8067.webp" alt="Красивый маникюр">
+            </div>
+        </div>
+
+        <div class="advantages">
+            <div class="adv-item"><i class="fas fa-hand-sparkles"></i><h3>Стерильность</h3><p>Одноразовые инструменты и автоклав</p></div>
+            <div class="adv-item"><i class="fas fa-paintbrush-fine"></i><h3>Авторский дизайн</h3><p>Уникальные рисунки, 3D, френч</p></div>
+            <div class="adv-item"><i class="fas fa-clock"></i><h3>Долговечность</h3><p>Покрытие держится 3+ недели</p></div>
+        </div>
+
+        <h2 id="services" class="section-title">Наши услуги</h2>
+        <div class="services-grid">
+            <div class="service-card"><h3>Маникюр + гель-лак</h3><div class="price">от 250 000 uzs</div><p>Комбинированный маникюр, покрытие гель-лак, уход за кутикулой</p></div>
+            <div class="service-card"><h3>Наращивание ногтей</h3><div class="price">от 350 000 uzs</div><p>Гель/акрил, коррекция, форма на выбор</p></div>
+            <div class="service-card"><h3>Дизайн (1 ноготь)</h3><div class="price">от 30 000 uzs</div><p>Слайдеры, роспись, стемпинг, втирка, стразы</p></div>
+            <div class="service-card"><h3>Spa-уход</h3><div class="price">120 000 uzs</div><p>Пилинг, парафинотерапия, массаж рук</p></div>
+        </div>
+
+        <h2 id="gallery" class="section-title">Наши работы</h2>
+        <div class="gallery">
+            <!-- 4 фотографии для галереи, все приведены к квадрату с помощью CSS -->
+            <div class="gallery-item"><img src="https://cdn.iz.ru/sites/default/files/inline/0_1%20%281%29.png" alt="Дизайн ногтей"></div>
+            <div class="gallery-item"><img src="https://gorodkirov.ru/media/WEBP/41/5fa440/main_photos/2026/3/8/173842/%D0%BC%D0%B0%D0%BD%D0%B8%D0%BA%D1%8E%D1%80_9png1200x675_q85_box-0%2C0%2C1536%2C863_crop_detail.webp" alt="Маникюр с дизайном"></div>
+            <div class="gallery-item"><img src="https://lgz.ru/upload/articles/084/9l0jlf8zxrsifmjsk7b3spnr6ta8mtc1.jpg" alt="Френч с узором"></div>
+            <div class="gallery-item"><img src="https://www.yuga.ru/media/d2/39/yfchgigachat__uhypkzz.webp" alt="Матовый маникюр"></div>
+        </div>
+
+        <div id="contacts" class="contact-block">
+            <div class="contact-info">
+                <h3>Свяжитесь с нами</h3>
+                <div class="contact-details">
+                    <p><i class="fas fa-map-marker-alt"></i> Навои, ул. Толстого 11</p>
+                    <p><i class="fas fa-phone-alt"></i> +998 99 288 00 38</p>
+                    <p><i class="far fa-clock"></i> Ежедневно 09:00 – 17:00</p>
+                    <p><i class="fab fa-instagram"></i> @gulilashes_befree</p>
+                    <p><i class="fab fa-telegram"></i> @gulilashes_befree</p>
+                </div>
+                <div class="social-links">
+                    <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-telegram"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div id="booking" class="form">
+                <h3>Запись на маникюр</h3>
+                <form id="appointmentForm">
+                    <input type="text" name="name" placeholder="Ваше имя" required>
+                    <input type="tel" name="phone" placeholder="Телефон" required>
+                    <input type="text" name="service" placeholder="Желаемая услуга">
+                    <textarea name="comment" rows="2" placeholder="Дата, время, пожелания"></textarea>
+                    <button type="submit" class="btn-primary" id="submitBtn">Отправить заявку</button>
+                </form>
+                <p style="font-size: 0.8rem; margin-top: 12px;">Мы перезвоним в течение 15 минут</p>
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <p>© 2026 GULI LASHES BEFREE — студия идеального маникюра</p>
+    </div>
+</footer>
+
+<div id="imageModal" class="modal-img" onclick="closeModal()">
+    <img id="modalImage" src="" alt="Увеличенное фото">
+</div>
+<div id="toast" class="toast-message"></div>
+
+<script>
+    const BOT_TOKEN = '8773430216:AAFcNoTO_bYiyUnXuP97nBflsol4Bo69DRY';
+    const CHAT_ID = '6422404236';
+
+    const galleryItems = document.querySelectorAll('.gallery-item img');
+    const modal = document.getElementById('imageModal');
+    const modalImg = document.getElementById('modalImage');
+    galleryItems.forEach(img => {
+        img.addEventListener('click', (e) => {
+            e.stopPropagation();
+            modal.style.display = 'flex';
+            modalImg.src = img.src;
+        });
+    });
+    function closeModal() {
+        modal.style.display = 'none';
+    }
+
+    const form = document.getElementById('appointmentForm');
+    const submitBtn = document.getElementById('submitBtn');
+    const toast = document.getElementById('toast');
+
+    function showMessage(text, isError = false) {
+        toast.textContent = text;
+        toast.style.background = isError ? '#c43a3a' : '#2e2a28';
+        toast.classList.add('show');
+        setTimeout(() => toast.classList.remove('show'), 4000);
+    }
+
+    async function sendToTelegram(data) {
+        const text = `✨ Новая заявка ✨\n\n👤 Имя: ${data.name}\n📞 Телефон: ${data.phone}\n💅 Услуга: ${data.service || 'не указана'}\n📝 Пожелания: ${data.comment || 'нет'}`;
+        const url = `https://api.telegram.org/bot${BOT_TOKEN}/sendMessage`;
+        const payload = {
+            chat_id: CHAT_ID,
+            text: text,
+            parse_mode: 'HTML'
+        };
+        const response = await fetch(url, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(payload)
+        });
+        if (!response.ok) throw new Error('Ошибка отправки');
+        return await response.json();
+    }
+
+    form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const name = form.querySelector('[name="name"]').value.trim();
+        const phone = form.querySelector('[name="phone"]').value.trim();
+        const service = form.querySelector('[name="service"]').value.trim();
+        const comment = form.querySelector('[name="comment"]').value.trim();
+
+        if (!name || !phone) {
+            showMessage('Заполните имя и телефон', true);
+            return;
+        }
+
+        submitBtn.classList.add('loading');
+        submitBtn.textContent = 'Отправка...';
+
+        try {
+            await sendToTelegram({ name, phone, service, comment });
+            showMessage('✅ Заявка отправлена! Мы свяжемся с вами.');
+            form.reset();
+        } catch (error) {
+            console.error(error);
+            showMessage('❌ Ошибка отправки. Попробуйте позже или напишите нам напрямую.', true);
+        } finally {
+            submitBtn.classList.remove('loading');
+            submitBtn.textContent = 'Отправить заявку';
+        }
+    });
+
+    document.querySelectorAll('.nav a, .btn-primary, .btn-outline').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+            const hash = this.getAttribute('href');
+            if (hash && hash.startsWith('#')) {
+                e.preventDefault();
+                const target = document.querySelector(hash);
+                if (target) target.scrollIntoView({ behavior: 'smooth' });
+            }
+        });
+    });
+</script>
+</body>
+</html>
